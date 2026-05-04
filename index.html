@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Comic-Con Parking System</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Comic-Con India Parking System</h1>
+    <p>Track vehicles, parking spots, sessions, tickets, and payments.</p>
+  </header>
+
+  <main>
+    <section class="panel">
+      <h2>Park a Vehicle</h2>
+      <form id="parkForm">
+        <div class="field-group">
+          <label for="licensePlate">License Plate</label>
+          <input id="licensePlate" name="licensePlate" type="text" required />
+        </div>
+        <div class="field-group">
+          <label for="make">Make</label>
+          <input id="make" name="make" type="text" required />
+        </div>
+        <div class="field-group">
+          <label for="model">Model</label>
+          <input id="model" name="model" type="text" required />
+        </div>
+        <div class="field-group">
+          <label for="color">Color</label>
+          <input id="color" name="color" type="text" required />
+        </div>
+        <div class="field-group inline">
+          <label for="vehicleType">Vehicle Type</label>
+          <select id="vehicleType" name="vehicleType" required></select>
+        </div>
+        <div class="field-group inline">
+          <label for="accessCategory">Access Category</label>
+          <select id="accessCategory" name="accessCategory" required></select>
+        </div>
+        <div class="field-group inline">
+          <label for="isEv">EV Vehicle?</label>
+          <input id="isEv" name="isEv" type="checkbox" />
+        </div>
+        <button type="submit">Generate Ticket & Allocate Spot</button>
+      </form>
+      <div id="parkMessage" class="message"></div>
+    </section>
+
+    <section class="grid">
+      <div class="panel">
+        <h2>Available Parking Spots</h2>
+        <table id="spotTable">
+          <thead>
+            <tr>
+              <th>Spot</th>
+              <th>Zone</th>
+              <th>Level</th>
+              <th>Reserved</th>
+              <th>EV</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <div class="panel">
+        <h2>Current Parked Vehicles</h2>
+        <table id="currentTable">
+          <thead>
+            <tr>
+              <th>Ticket</th>
+              <th>License</th>
+              <th>Type</th>
+              <th>Category</th>
+              <th>Spot</th>
+              <th>Entry</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Parking Sessions</h2>
+      <table id="sessionTable">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>License</th>
+            <th>Spot</th>
+            <th>Entry</th>
+            <th>Exit</th>
+            <th>Fee</th>
+            <th>Payment</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

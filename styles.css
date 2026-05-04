@@ -1,0 +1,161 @@
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f7f8fb;
+  color: #20232a;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background: linear-gradient(135deg, #1f3c88, #4b6cb7);
+  color: white;
+  padding: 2rem 1.5rem;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0 0 0.5rem;
+  font-size: clamp(2rem, 3vw, 3rem);
+}
+
+header p {
+  margin: 0;
+  opacity: 0.85;
+}
+
+main {
+  max-width: 1200px;
+  margin: 1.5rem auto;
+  padding: 0 1.5rem 2rem;
+}
+
+.panel {
+  background: white;
+  border: 1px solid #dde2ec;
+  border-radius: 16px;
+  box-shadow: 0 14px 30px rgba(31, 56, 136, 0.08);
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.grid {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 960px) {
+  .grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+h2 {
+  margin-top: 0;
+  color: #1a2138;
+}
+
+form {
+  display: grid;
+  gap: 1rem;
+}
+
+.field-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.field-group.inline {
+  display: grid;
+  grid-template-columns: 1fr;
+}
+
+label {
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+
+input[type="text"], select {
+  border: 1px solid #cbd2e0;
+  border-radius: 10px;
+  padding: 0.85rem 1rem;
+  font-size: 1rem;
+}
+
+input[type="checkbox"] {
+  width: auto;
+  margin-top: 0.4rem;
+}
+
+button {
+  background: #1f3c88;
+  border: none;
+  color: white;
+  border-radius: 12px;
+  padding: 0.95rem 1.25rem;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+
+button:hover {
+  background: #273f8f;
+  transform: translateY(-1px);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+
+th, td {
+  text-align: left;
+  padding: 0.9rem 0.75rem;
+  border-bottom: 1px solid #e6eaf0;
+}
+
+th {
+  font-weight: 700;
+  background: #f4f7fb;
+}
+
+tr:hover {
+  background: #fafbff;
+}
+
+.message {
+  margin-top: 1rem;
+  padding: 1rem;
+  border-radius: 14px;
+  border: 1px solid transparent;
+}
+
+.message.success {
+  background: #effcf0;
+  border-color: #b7ebc6;
+  color: #1d6a3f;
+}
+
+.message.error {
+  background: #fff1f0;
+  border-color: #ffccc7;
+  color: #a61b1b;
+}
+
+.status-occupied {
+  color: #b83232;
+  font-weight: 700;
+}
+
+.status-available {
+  color: #216e39;
+  font-weight: 700;
+}
